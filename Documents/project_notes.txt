@@ -1,0 +1,20 @@
+Project Name:
+ScamDNA
+
+Problem:
+Cyber scam clues remain isolated.
+
+Solution:
+Connect scam artifacts and reveal hidden relationships.
+
+Inputs:
+Phone
+Website
+Telegram
+Wallet
+
+Outputs:
+Relationship Graph
+Risk Score
+AI Summary
+Dashboard
